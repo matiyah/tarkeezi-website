@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://matiyah.github.io/tarkeezi-website/sitemap.xml
+Sitemap: https://tarkeezi.com/sitemap.xml

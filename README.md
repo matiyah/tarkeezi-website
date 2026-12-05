@@ -1,7 +1,7 @@
 # Tarkeezi website
 
 Static site for the Tarkeezi iPhone app: home, features, FAQ, support and privacy policy.
-Served with GitHub Pages from the `main` branch root. No build step.
+Served at https://tarkeezi.com with GitHub Pages from the `main` branch root (see `CNAME`). No build step.
 
 - `index.html`, `features.html`, `faq.html`, `support.html`, `privacy.html`
 - `assets/` holds the shared stylesheet and icons
